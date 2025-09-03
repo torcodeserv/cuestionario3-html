@@ -167,14 +167,13 @@
                 
                 // Añadir desglose de cada pregunta
                 const questions = [
-                    "¿Qué significa HTML?",
-                    "¿Cuál es la función principal de HTML?",
-                    "¿Cómo se cierran las etiquetas HTML?",
-                    "¿Qué extensión debe tener un archivo HTML?",
-                    "¿Qué etiqueta se usa para crear un título principal?",
-                    "¿Dónde va la información que NO se muestra en la página?",
-                    "¿Qué etiqueta se usa para párrafos?",
-                    "En la analogía de la casa, ¿qué representa HTML?"
+                    "¿Cuántos niveles de encabezados existen en HTML?",
+                    "¿Cuál es la regla principal sobre el uso de h1 en una página?",
+                    "¿Cuál es la forma correcta de separar párrafos en HTML?",
+                    "¿Qué significa jerarquía semántica en HTML?",
+                    "¿Cuál es el orden correcto de jerarquía de encabezados?",
+                    "¿Por qué es importante la jerarquía de encabezados para la accesibilidad?",
+                    "¿Cuántas oraciones debe tener idealmente un párrafo?"
                 ];
                 
                 doc.setFont('helvetica', 'normal');
