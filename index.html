@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuestionario HTML</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./CSS/Style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header row">
+            <div class="logo col-md-2">
+                <img src="./IMG/Logo.png" alt="Logo"  style="height: 100px;">
+            </div>
+            <div class="title col-md-10">
+                <h1>📝 Cuestionario de Evaluación</h1>
+                <h3>Capítulo 3: Encabezados y párrafos</h3>
+            </div>
+        </div>
+
+        <div class="quiz-content" id="quiz">
+            <!-- Campo para nombre del estudiante -->
+            <div class="student-info">
+                <h3>Información del Estudiante</h3>
+                <div class="form-group">
+                    <label for="studentName">Nombre del Estudiante: <span class="required">*</span></label>
+                    <input type="text" id="studentName" class="form-control" required>
+                </div>
+            </div>
+            
+            <!-- Pregunta 1 -->
+            <div class="question">
+                <h3>
+                    <span class="question-number">1</span>
+                    ¿Cuántos niveles de encabezados existen en HTML?
+                </h3>
+                <ul class="options">
+                    <li>
+                        <label>
+                            <input type="radio" name="q1" value="a">
+                            A. 4 niveles (h1-h4)
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q1" value="b">
+                            B. 6 niveles (h1-h6)
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q1" value="c">
+                            C. 8 niveles (h1-h8)
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q1" value="d">
+                            D. No hay límite
+                        </label>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Pregunta 2 -->
+            <div class="question">
+                <h3>
+                    <span class="question-number">2</span>
+                    ¿Cuál es la regla principal sobre el uso de h1 en una página?
+                </h3>
+                <ul class="options">
+                    <li>
+                        <label>
+                            <input type="radio" name="q2" value="a">
+                            A. Puedes usar tantos h1 como necesites
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q2" value="b">
+                            B. Solo debes usar un h1 por página
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q2" value="c">
+                            C. h1 solo se usa en el footer
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q2" value="d">
+                            D. h1 es solo para título de artículos
+                        </label>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Pregunta 3 -->
+            <div class="question">
+                <h3>
+                    <span class="question-number">3</span>
+                    ¿Cuál es la forma correcta de separar párrafos en HTML?
+                </h3>
+                <ul class="options">
+                    <li>
+                        <label>
+                            <input type="radio" name="q3" value="a">
+                            A. Usar &lt;br&gt; &lt;br&gt; entre oraciones
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q3" value="b">
+                            B. Usar multiples &lt;p&gt; para cada párrafo
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q3" value="c">
+                            C. Usar &lt;div&gt; para separar contenido
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q3" value="d">
+                            D. Usar espacios en blanco
+                        </label>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Pregunta 4 -->
+            <div class="question">
+                <h3>
+                    <span class="question-number">4</span>
+                    ¿Qué significa jerarquía semántica en HTML?
+                </h3>
+                <ul class="options">
+                    <li>
+                        <label>
+                            <input type="radio" name="q4" value="a">
+                            A. El tamaño de los elementos
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q4" value="b">
+                            B. El color de los encabezados
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q4" value="c">
+                            C. Dar significado y estructura lógica al contenido
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q4" value="d">
+                            D. La velocidad de carga de la página
+                        </label>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Pregunta 5 -->
+            <div class="question">
+                <h3>
+                    <span class="question-number">5</span>
+                    ¿Cuál es el orden correcto de jerarquía de encabezados?
+                </h3>
+                <ul class="options">
+                    <li>
+                        <label>
+                            <input type="radio" name="q5" value="a">
+                            A. h1 → h3 → h2 → h4
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q5" value="b">
+                            B. h1 → h2 → h3 → h4
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q5" value="c">
+                            C. h6 → h5 → h4 → h3
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q5" value="d">
+                            D. No importa el orden
+                        </label>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Pregunta 6 -->
+            <div class="question">
+                <h3>
+                    <span class="question-number">6</span>
+                    ¿Por qué es importante la jerarquía de encabezados para la accesibilidad?
+                </h3>
+                <ul class="options">
+                    <li>
+                        <label>
+                            <input type="radio" name="q6" value="a">
+                            A. Solo afecta el SEO de Google
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q6" value="b">
+                            B. Los lectores de pantalla la usan para navegación
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q6" value="c">
+                            C. Hace que la página cargue más rápido
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q6" value="d">
+                            D. No tiene relación con la accesibilidad
+                        </label>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Pregunta 7 -->
+            <div class="question">
+                <h3>
+                    <span class="question-number">7</span>
+                    ¿Cuántas oraciones debe tener idealmente un párrafo?
+                </h3>
+                <ul class="options">
+                    <li>
+                        <label>
+                            <input type="radio" name="q7" value="a">
+                            A. 1 oración únicamente
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q7" value="b">
+                            B. Entre 2-5 oraciones
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q7" value="c">
+                            C. Mas de 10 oraciones
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q7" value="d">
+                            D. No hay reglas específicas
+                        </label>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="buttons">
+                <button type="button" class="btn btn-primary" onclick="gradeQuiz()">
+                    🎯 Calificar Cuestionario
+                </button>
+            </div>
+        </div>
+
+        <div class="results" id="results">
+            <h2>📊 Resultados del Cuestionario</h2>
+            <div class="score" id="score"></div>
+            <div class="grade-info" id="gradeInfo"></div>
+            <div class="buttons">
+                <button type="button" class="btn btn-secondary" onclick="downloadResults()">
+                    Descargar Resultados (PDF)
+                </button>
+                <button type="button" class="btn btn-primary" onclick="restartQuiz()">
+                    🔄 Reiniciar Cuestionario
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="./JS/JavaScript.js"></script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</body>
+</html>
